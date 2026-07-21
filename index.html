@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simon Says Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Simon Says</h1>
+
+  <div class="scoreboard">
+    <div class="score-box">
+      <span class="score-label">Level</span>
+      <span id="level-title">0</span>
+    </div>
+    <div class="score-box">
+      <span class="score-label">Best</span>
+      <span id="best-score">0</span>
+    </div>
+  </div>
+
+  <p id="message" aria-live="polite">Press Start to play</p>
+
+  <div id="game-container">
+    <button class="color-button" id="green" data-key="1" aria-label="Green"></button>
+    <button class="color-button" id="red" data-key="2" aria-label="Red"></button>
+    <button class="color-button" id="yellow" data-key="3" aria-label="Yellow"></button>
+    <button class="color-button" id="blue" data-key="4" aria-label="Blue"></button>
+  </div>
+
+  <button id="start-btn">Start Game</button>
+  <p class="hint">Tip: you can also play with keys 1&nbsp;2&nbsp;3&nbsp;4</p>
+
+  <!-- Sounds -->
+  <audio id="green-sound" src="https://s3.amazonaws.com/freecodecamp/simonSound1.mp3" preload="auto"></audio>
+  <audio id="red-sound" src="https://s3.amazonaws.com/freecodecamp/simonSound2.mp3" preload="auto"></audio>
+  <audio id="yellow-sound" src="https://s3.amazonaws.com/freecodecamp/simonSound3.mp3" preload="auto"></audio>
+  <audio id="blue-sound" src="https://s3.amazonaws.com/freecodecamp/simonSound4.mp3" preload="auto"></audio>
+  <audio id="wrong-sound" src="https://s3.amazonaws.com/adam-recvlohe-sounds/error.mp3" preload="auto"></audio>
+
+  <script src="app.js"></script>
+</body>
+</html>
